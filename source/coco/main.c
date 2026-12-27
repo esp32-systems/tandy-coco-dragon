@@ -71,8 +71,8 @@ static uint8_t *_Physical(uint32_t a) { return (a < COCO_RAM) ? &cocoMemory.ram[
 
 static void _Describe(int line,char *buffer,int size) {
     const PIA6821SIDE *p = coco.pia[0].side,*q = coco.pia[1].side;
-    if (line == 0) snprintf(buffer,size,"SAM %04X  VDG %02X  screen %04X  line %3d",coco.sam,coco.mode,((coco.sam >> 3) & 0x7F) << 9,CCOLine());
-    else snprintf(buffer,size,"PIA 0 %02X %02X %02X %02X  PIA 1 %02X %02X %02X %02X",p[0].output,p[0].control,p[1].output,p[1].control,
+    if (line == 0) snprintf(buffer,size,"SAM   \t%04X         \tVDG   \t%02X  \tscreen \t%04X  \tline \t%d",coco.sam,coco.mode,((coco.sam >> 3) & 0x7F) << 9,CCOLine());
+    else snprintf(buffer,size,"PIA 0 \t%02X %02X %02X %02X  \tPIA 1 \t%02X %02X %02X %02X",p[0].output,p[0].control,p[1].output,p[1].control,
                   q[0].output,q[0].control,q[1].output,q[1].control);
 }
 static const DBGMACHINE debugged = { { &cpu6809,NULL },{ "6809",NULL },_Pointer,_Physical,_Describe,CCOExecute,CCOPressReset,CTLUpdate };

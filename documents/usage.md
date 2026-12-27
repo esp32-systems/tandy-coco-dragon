@@ -47,6 +47,21 @@ Letters, digits and most signs are as they are on the PC's keys. The signs over 
 
 Gamepads are the joysticks, and the first is the right one. Any of the four buttons fires. The number pad is the right joystick too, with 0 to fire.
 
+## The debugger
+
+| | |
+| --- | --- |
+| Scroll Lock | Stop, and run again |
+| F5, Escape | Run |
+| F7, F8 | One instruction, or over a call |
+| F9 | A breakpoint at the top line, or none |
+| F2 | Back to where it is |
+| F3 | The memory as the processor sees it, or all of it |
+| F1 | Restart |
+| 0-9, A-F | The code's address. With Shift, the memory's |
+| Up, Down | The memory, a screenful back or on |
+| Tab, held | The picture |
+
 ## Tapes
 
 "Restart, and load the tape" types `CLOAD` or `CLOADM` as the tape needs, and runs it. While the tape moves everything goes as fast as it can, unless "Tapes" in the menu is "Real".
@@ -71,3 +86,11 @@ It chooses the model, tape, cartridge, disks, speeds, colours and volume. The mo
 - **6809** : "Turbo" gives the processor all the time there is. The picture and the clock stay as they were, but most games are then far too fast.
 - **False colours** : on an American television, thin black and white lines look blue and red. Many CoCo games are drawn that way. Which is which changes each time a real one is turned on, so if a game's colours look wrong, try the other. Dragons don't have them.
 - **CoCo 3's monitor** : its games ask which you have. Answer the same as the menu says.
+
+## Controlling it from the PC
+
+`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. It copies files, starts programs, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
+
+```
+control.py shot   save the display, as shot.png
+```

@@ -337,6 +337,9 @@ int KEEPINRAM(CCOExecute)(int cycles) {
  * @brief      A frame ends when the first line of the next begins.
  */
 void KEEPINRAM(CCORunFrame)(bool draw) {
+    #ifdef CPU_DEBUGGER
+    DBGNewFrame();
+    #endif
     const uint64_t before = cpu6809.totalCycles;
     isDrawn = draw;isFrameDone = false;
     while (!isFrameDone) {
