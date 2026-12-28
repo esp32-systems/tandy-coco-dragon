@@ -3,6 +3,7 @@
 ## 28th December 2026 : version 1.5
 
 - **On the SD card, everything is in `/tandy-coco-dragon`** : the ROMs in `/tandy-coco-dragon/system`, which were in `/roms`. It was `/coco` for the rest. Move yours, or it won't find them.
+- **The menu's lists start in `/tandy-coco-dragon`**, if it is there and nothing has been chosen yet, and not at the top of the card.
 
 ## 28th December 2026 : version 1.4
 
