@@ -2,7 +2,7 @@
 
 ## Not released yet
 
-- **Its directories on the SD card have the same name as the project** : `/coco` is now `/tandy-coco-dragon`, and `/roms/coco` is `/roms/tandy-coco-dragon`. Rename yours, or it won't find your files.
+- **On the SD card, everything is in `/tandy-coco-dragon`** : the ROMs in `/tandy-coco-dragon/system`, which were in `/roms`. It was `/coco` for the rest. Move yours, or it won't find them.
 
 ## 28th December 2026 : version 1.4
 

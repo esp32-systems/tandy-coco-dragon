@@ -28,7 +28,7 @@ If you build it yourself, the file is `source/coco/build/board/p4/firmware.facto
 
 ### Adding the ROMs
 
-Put the board's SD card in your PC. Create a folder on it called `roms`, and inside that a folder called `coco`. Copy the ROM files into the `coco` folder, then put the card back in the board and restart it.
+Put the board's SD card in your PC. Create a folder on it called `tandy-coco-dragon`, and inside that a folder called `system`. Copy the ROM files into the `system` folder, then put the card back in the board and restart it.
 
 If a ROM is missing, the screen tells you which one, and the emulator starts when it is there.
 
@@ -49,7 +49,7 @@ sudo usermod -aG dialout $USER
 There is nothing to install: the emulator runs from its own folder.
 
 1. Unpack the Windows download into a folder, such as `C:\coco`. Keep `coco.exe` and `SDL3.dll` together.
-2. In that folder, create a folder called `roms`, and inside that a folder called `coco`.
+2. In that folder, create a folder called `roms`, and inside that a folder called `tandy-coco-dragon`.
 3. Copy the ROM files into it.
 4. Double-click `coco.exe`. The computer starts in BASIC.
 
