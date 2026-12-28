@@ -1,6 +1,6 @@
 # Changes, newest first
 
-## Not released yet
+## 28th December 2026 : version 1.5
 
 - **On the SD card, everything is in `/tandy-coco-dragon`** : the ROMs in `/tandy-coco-dragon/system`, which were in `/roms`. It was `/coco` for the rest. Move yours, or it won't find them.
 
