@@ -19,7 +19,7 @@ from control import *
 
 NAME = "the CoCo"
 GREETING = "COCOCONTROL"
-ROMS = "coco"
+ROMS = "tandy-coco-dragon"
 HAS = "cart tape rewind turbo sound network profile regs load type joy screen"
 FRAME_RATE = 14318180 / 16 / (262 * 57)   # 59.92 frames a second, for the CoCo. The Dragon is 49.97
 REGISTERS = [ "A","B","X","Y","U","S","DP","CC","PC" ]

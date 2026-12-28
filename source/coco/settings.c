@@ -28,8 +28,8 @@
 #define DIRECTORY       "/"
 #define FILE_NAME       "/coco.cfg"
 #else
-#define DIRECTORY       "/coco"
-#define FILE_NAME       "/coco/coco.cfg"                                          // The rest of the card is for other things.
+#define DIRECTORY       "/tandy-coco-dragon"
+#define FILE_NAME       "/tandy-coco-dragon/coco.cfg"                                          // The rest of the card is for other things.
 #endif
 #define FILE_SIZE       (2048)                                                      // The most that is read
 #define USUAL_VOLUME    (70)

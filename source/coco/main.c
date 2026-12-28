@@ -163,7 +163,7 @@ static bool _CheckROMs(void) {
     const COCOMODEL *m = CCOGetModelInfo(CCOGetModel());
     roms[m->low].isOptional = roms[m->high].isOptional = false;
     CTLSetWaiting(true);
-    if (!ROMLoad("coco",roms,CTLUpdate)) return false;
+    if (!ROMLoad("tandy-coco-dragon",roms,CTLUpdate)) return false;
     CCOSetROMs(roms);
     CTLSetWaiting(false);
     return true;
@@ -176,7 +176,7 @@ int MAINPROGRAM(void) {
     SNDInitialise();
     NETInitialise();
     if (!CCOInitialise()) { LOG("Not enough memory");return 1; }
-    if (!ROMLoad("coco",roms,CTLUpdate)) return 1;
+    if (!ROMLoad("tandy-coco-dragon",roms,CTLUpdate)) return 1;
     CCOSetROMs(roms);
     if (AUDInitialise(SNDGetSampleFrequency())) SNDSetSource(AUDFill);
     INPInitialise();

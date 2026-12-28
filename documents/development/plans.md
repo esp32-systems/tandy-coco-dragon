@@ -15,7 +15,7 @@ The Tandy Color Computers 1, 2 and 3, and the Dragon 32 and 64, **as one emulato
 | Disk controllers (WD1773, WD2797) | `oric` or `atariste` have relatives of them |
 | SAM, 6847, GIME, cartridges, tapes (`.cas`) and disks (`.dsk`) | New |
 
-All the ROMs are in `build/roms/coco`, exactly as MAME has them.
+All the ROMs are in `build/roms/tandy-coco-dragon`, exactly as MAME has them.
 
 ## Phases
 

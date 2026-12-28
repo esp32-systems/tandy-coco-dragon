@@ -90,7 +90,7 @@ static void _LookForROMs(void) {
     static ROMFILE all[COCO_ROMS + 1];
     if (roms == NULL) return;
     for (int i = 0;i < COCO_ROMS;i++) { all[i] = roms[i];all[i].isOptional = true; }
-    if (!ROMLoad("coco",all,NULL)) return;
+    if (!ROMLoad("tandy-coco-dragon",all,NULL)) return;
     for (int i = 0;i < COCO_ROMS;i++) roms[i].data = all[i].data;
     CCOSetROMs(roms);
 }
