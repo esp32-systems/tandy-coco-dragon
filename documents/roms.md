@@ -2,7 +2,7 @@
 
 They aren't included, as they are copyright and aren't free to publish.
 
-**Put them in `/tandy-coco-dragon/system` on the SD card.** On a PC that is `roms/tandy-coco-dragon`, in the directory that the program is in, or `build/roms/tandy-coco-dragon` if you built it yourself.
+**Put them in `/systems/roms/tandy-coco-dragon` on the SD card.** On a PC that is `roms/tandy-coco-dragon`, in the directory that the program is in, or `build/roms/tandy-coco-dragon` if you built it yourself.
 
 Only those of the model that you choose have to be there. If a model's ROMs are missing, the menu passes over it and says which file it needs.
 
