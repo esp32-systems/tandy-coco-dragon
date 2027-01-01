@@ -15,6 +15,8 @@ It needs a C compiler, CMake and SDL3. `build/coco --help` lists the options.
 
 | | |
 | --- | --- |
+| `<file>` | Start this file, from anywhere on the PC. It can be before or after the options |
+| `-start <file>` | Start one that is on the storage |
 | `-model <name>` | `coco2` (as it is without this), `coco3`, `dragon32`, `dragon64` |
 | `-load <file>` | A tape, cartridge or disk from the PC. It is started too |
 | `-tape` `-cart` `-a` `-b` `-c` `-d` `<path>` | A tape, a cartridge, or a disk in drive 0 to 3, on the storage |
