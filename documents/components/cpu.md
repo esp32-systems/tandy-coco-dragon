@@ -1,4 +1,4 @@
-# The 6809 : `components/cpu6809`
+# The 6809 : `shared/parts/6809`
 
 `cpu_execute.h` is included by the machine, after it has said how memory is read and written, so there is no call for each access. `cpu_lines.c` has the lines from outside : IRQ, FIRQ, NMI and HALT.
 
