@@ -93,7 +93,7 @@ static bool drawBox = true;                                                     
  */
 static void _StartAtHome(void) {
     FSOBJECTINFO info;
-    if (strcmp(directory,"/") == 0 && FSStatus("/tandy-coco-dragon",&info) >= 0 && info.isDirectory) strcpy(directory,"/tandy-coco-dragon");
+    if (strcmp(directory,"/") == 0 && FSStatus("/software/tandy-coco-dragon",&info) >= 0 && info.isDirectory) strcpy(directory,"/software/tandy-coco-dragon");
 }
 
 static void _Open(void);

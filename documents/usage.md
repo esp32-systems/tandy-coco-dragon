@@ -81,7 +81,7 @@ While a program uses a disk everything goes as fast as it can, unless "Disks" in
 
 ## The menu
 
-It chooses the model, tape, cartridge, disks, speeds, colours and volume. The model and the cartridge change at the next restart. What you choose is kept in `coco.cfg`, which on the board is in `/tandy-coco-dragon` on the SD card.
+It chooses the model, tape, cartridge, disks, speeds, colours and volume. The model and the cartridge change at the next restart. What you choose is kept in `coco.cfg`, which on the board is in `/software/tandy-coco-dragon` on the SD card.
 
 - **6809** : "Turbo" gives the processor all the time there is. The picture and the clock stay as they were, but most games are then far too fast.
 - **False colours** : on an American television, thin black and white lines look blue and red. Many CoCo games are drawn that way. Which is which changes each time a real one is turned on, so if a game's colours look wrong, try the other. Dragons don't have them.
